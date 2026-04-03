@@ -1,0 +1,13 @@
+{
+  "name": "clinica-fabricia-queiroz",
+  "version": "1.0.0",
+  "description": "Landing page clínica de estética",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "start": "vercel start"
+  },
+  "framework": null,
+  "buildCommand": "echo no-build",
+  "outputDirectory": "."
+}
